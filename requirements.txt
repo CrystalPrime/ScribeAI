@@ -1,0 +1,7 @@
+torch
+transformers
+soundfile
+resampy
+huggingface-hub
+gradio
+python-dotenv
